@@ -54,7 +54,7 @@
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.2",
     "@vitest/coverage-v8": "^5.1.0",
-    "oxfmt": "^0.78.0",
+    "oxfmt": "^0.80.0",
     "typescript": "^6.0.2",
     "vitest": "^5.1.0",
     "zshy": "^0.8.1"
