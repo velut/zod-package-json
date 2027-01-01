@@ -10,7 +10,7 @@
         "oxfmt": "^0.85.0",
         "typescript": "^6.0.2",
         "vitest": "^5.1.0",
-        "zshy": "^0.8.1",
+        "zshy": "^0.9.0",
       },
       "peerDependencies": {
         "zod": "^4.0.0",
@@ -404,7 +404,7 @@
 
     "zod": ["zod@4.1.13", "", {}, "sha512-AvvthqfqrAhNH9dnfmrfKzX5upOdjUVJYFqNSlkmGf64gRaTzlPwz99IHYnVs28qYAybvAlBV+H7pn0saFY4Ig=="],
 
-    "zshy": ["zshy@0.8.1", "", { "dependencies": { "arg": "^5.0.2", "fast-glob": "^3.3.2", "table": "^6.9.0" }, "peerDependencies": { "typescript": ">5.5.0 <7.0.0" }, "bin": { "zshy": "dist/index.cjs" } }, "sha512-fJcFp6zVlrdFT25dCn3d7lYu8zEZ6T1jsG3i7f+xlcIgqXYuYa8D/IyLktNajlF+Go213uufTfV1RdqOSA9dNQ=="],
+    "zshy": ["zshy@0.9.0", "", { "dependencies": { "arg": "^5.0.2", "fast-glob": "^3.3.2", "table": "^6.9.0" }, "peerDependencies": { "typescript": ">=7.1.0" }, "bin": { "zshy": "dist/index.js" } }, "sha512-P8/85wbwqaj/EscKw2kK92I8iydGSp7uH6Lae+qmK+XxgtAPbdxk1jS1iX9/0cJ+Yo09vVkVT/C5wwgzkFcwyw=="],
 
     "@arethetypeswrong/core/typescript": ["typescript@5.6.1-rc", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-E3b2+1zEFu84jB0YQi9BORDjz9+jGbwwy1Zi3G0LUNw7a7cePUrHMRNy8aPh53nXpkFGVHSxIZo5vKTfYaFiBQ=="],
 
